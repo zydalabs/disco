@@ -1,3 +1,9 @@
+## Unreleased (zydalabs fork)
+
+- Switched from `numo-narray` to `numo-narray-alt`, a maintained drop-in fork that builds on Ruby 4.0 and GCC 15.
+  It keeps the same `require "numo/narray"` path, classes and binary layout, so `load_json` reads models saved before.
+- Requires Ruby >= 3.2, like `numo-narray-alt`.
+
 ## 0.3.2 (2022-09-26)
 
 - Fixed issue when `fit` is called multiple times
